@@ -49,7 +49,7 @@ dependencies {
   implementation("org.apache.commons:commons-configuration2:2.15.1")
   implementation("commons-beanutils:commons-beanutils:1.11.0")
 
-  implementation("io.grpc:grpc-stub:1.85.1")
+  implementation("io.grpc:grpc-stub:1.86.0")
   implementation("io.grpc:grpc-protobuf:1.86.0")
   implementation("io.grpc:grpc-netty:1.86.0")
   implementation("com.google.protobuf:protobuf-java:4.36.2")
